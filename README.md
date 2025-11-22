@@ -1,4 +1,7 @@
 In this project, let's build a **Nxt Trendz - Products Filters Group** app by applying the concepts we have learned till now.
+LIVE LINK: https://winddaanxt.ccbp.tech/login
+
+To login use:- -For Prime user Testing username:rahul password:rahul@2021 -For Non-Prime user Testing username:raja password:raja@2021
 
 ### Refer to the images below:
 
